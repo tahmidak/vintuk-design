@@ -1,0 +1,206 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+.serif{font-family:var(--font-serif);}
+.tag-d{display:inline-block;font-size:9px;letter-spacing:.12em;text-transform:uppercase;background:#1a2b18;color:#7ab55c;border:0.5px solid #3d5c38;padding:3px 9px;border-radius:3px;margin-bottom:16px;}
+.label{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#5c7a4e;margin-bottom:10px;}
+</style>
+
+<div style="font-family:var(--font-sans);display:flex;flex-direction:column;gap:32px;">
+
+  <!-- ===================== HEADER ===================== -->
+  <div>
+    <div class="tag-d">Header — Default (Dark)</div>
+
+    <!-- DESKTOP NAV -->
+    <div style="background:#0a0d0a;border:0.5px solid #2a3628;border-radius:8px;overflow:hidden;">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:64px;border-bottom:0.5px solid #1a2b18;">
+
+        <!-- LOGO -->
+        <a style="display:flex;align-items:baseline;gap:2px;text-decoration:none;">
+          <span style="font-family:var(--font-serif);font-size:20px;color:#f0f0ee;letter-spacing:.02em;">Vantage UK</span>
+          <span style="font-family:var(--font-serif);font-size:20px;color:#7ab55c;">.</span>
+        </a>
+
+        <!-- NAV LINKS -->
+        <nav style="display:flex;align-items:center;gap:36px;">
+          <a style="font-size:13px;color:#f0f0ee;text-decoration:none;letter-spacing:.04em;border-bottom:1px solid #4a7c3f;padding-bottom:1px;">Home</a>
+          <a style="font-size:13px;color:#8a9688;text-decoration:none;letter-spacing:.04em;">Services</a>
+          <a style="font-size:13px;color:#8a9688;text-decoration:none;letter-spacing:.04em;">About</a>
+          <a style="font-size:13px;color:#8a9688;text-decoration:none;letter-spacing:.04em;">Process</a>
+          <a style="font-size:13px;color:#8a9688;text-decoration:none;letter-spacing:.04em;">Contact</a>
+        </nav>
+
+        <!-- CTA -->
+        <a style="background:#4a7c3f;color:#e8f5e3;padding:9px 20px;border-radius:3px;font-size:12px;letter-spacing:.05em;text-decoration:none;">Request a Consultation</a>
+      </div>
+
+      <!-- ANNOUNCEMENT BAR — optional -->
+      <div style="background:#0f1410;padding:8px 40px;display:flex;align-items:center;justify-content:center;gap:8px;">
+        <div style="width:5px;height:5px;background:#4a7c3f;border-radius:50%;"></div>
+        <p style="font-size:11px;color:#5c7a4e;letter-spacing:.06em;">Structured Digital Marketing for UK Businesses &nbsp;·&nbsp; Strategy, SEO, Content & Performance</p>
+        <div style="width:5px;height:5px;background:#4a7c3f;border-radius:50%;"></div>
+      </div>
+    </div>
+
+    <!-- ANNOTATION -->
+    <div style="display:flex;gap:40px;margin-top:12px;padding:0 4px;">
+      <div style="flex:1;">
+        <p class="label">Logo</p>
+        <p style="font-size:12px;color:#8a9688;line-height:1.6;">Cormorant Garamond, 20px. "Vantage UK" in #F0F0EE, full stop in #7AB55C. No icon — the serif weight carries the brand alone.</p>
+      </div>
+      <div style="flex:1;">
+        <p class="label">Nav links</p>
+        <p style="font-size:12px;color:#8a9688;line-height:1.6;">Active page: #F0F0EE with 1px green underline. Inactive: #8A9688. DM Sans, 13px, letter-spacing 0.04em. No hover background — only colour shift.</p>
+      </div>
+      <div style="flex:1;">
+        <p class="label">CTA button</p>
+        <p style="font-size:12px;color:#8a9688;line-height:1.6;">Solid green #4A7C3F. 3px border-radius. On hover: darken to #3d6834. Never ghost on the header — only solid green.</p>
+      </div>
+      <div style="flex:1;">
+        <p class="label">Announcement bar</p>
+        <p style="font-size:12px;color:#8a9688;line-height:1.6;">Optional. Use #0F1410 surface. One-liner with green dot separators. Remove if it feels cluttered.</p>
+      </div>
+    </div>
+
+    <!-- SCROLLED / STICKY STATE -->
+    <div style="margin-top:20px;">
+      <p class="label">Scrolled / sticky state</p>
+      <div style="background:#0a0d0a;border:0.5px solid #2a3628;border-top:1px solid #2a3628;border-radius:8px;overflow:hidden;">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:52px;">
+          <a style="display:flex;align-items:baseline;gap:2px;text-decoration:none;">
+            <span style="font-family:var(--font-serif);font-size:17px;color:#f0f0ee;letter-spacing:.02em;">Vantage UK</span>
+            <span style="font-family:var(--font-serif);font-size:17px;color:#7ab55c;">.</span>
+          </a>
+          <nav style="display:flex;align-items:center;gap:32px;">
+            <a style="font-size:12px;color:#f0f0ee;text-decoration:none;letter-spacing:.04em;border-bottom:1px solid #4a7c3f;padding-bottom:1px;">Home</a>
+            <a style="font-size:12px;color:#8a9688;text-decoration:none;letter-spacing:.04em;">Services</a>
+            <a style="font-size:12px;color:#8a9688;text-decoration:none;letter-spacing:.04em;">About</a>
+            <a style="font-size:12px;color:#8a9688;text-decoration:none;letter-spacing:.04em;">Process</a>
+            <a style="font-size:12px;color:#8a9688;text-decoration:none;letter-spacing:.04em;">Contact</a>
+          </nav>
+          <a style="background:#4a7c3f;color:#e8f5e3;padding:7px 16px;border-radius:3px;font-size:11px;letter-spacing:.05em;text-decoration:none;">Consultation</a>
+        </div>
+      </div>
+      <p style="font-size:12px;color:#8a9688;margin-top:8px;line-height:1.6;">Sticky state: height reduces from 64px → 52px. Logo drops from 20px → 17px. Button label shortens to "Consultation". Announcement bar disappears. Border-top becomes 1px solid #2A3628 to separate from page content.</p>
+    </div>
+
+    <!-- MOBILE STATE -->
+    <div style="margin-top:20px;">
+      <p class="label">Mobile header</p>
+      <div style="background:#0a0d0a;border:0.5px solid #2a3628;border-radius:8px;overflow:hidden;max-width:360px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:56px;border-bottom:0.5px solid #1a2b18;">
+          <a style="display:flex;align-items:baseline;gap:2px;text-decoration:none;">
+            <span style="font-family:var(--font-serif);font-size:18px;color:#f0f0ee;">Vantage UK</span>
+            <span style="font-family:var(--font-serif);font-size:18px;color:#7ab55c;">.</span>
+          </a>
+          <div style="display:flex;flex-direction:column;gap:5px;cursor:pointer;">
+            <div style="width:22px;height:1.5px;background:#f0f0ee;"></div>
+            <div style="width:16px;height:1.5px;background:#7ab55c;"></div>
+            <div style="width:22px;height:1.5px;background:#f0f0ee;"></div>
+          </div>
+        </div>
+        <!-- mobile menu open state -->
+        <div style="padding:20px;display:flex;flex-direction:column;gap:0;border-bottom:0.5px solid #1a2b18;">
+          <a style="font-size:13px;color:#f0f0ee;text-decoration:none;padding:12px 0;border-bottom:0.5px solid #1a2b18;letter-spacing:.04em;display:flex;justify-content:space-between;">Home <span style="color:#4a7c3f;">—</span></a>
+          <a style="font-size:13px;color:#8a9688;text-decoration:none;padding:12px 0;border-bottom:0.5px solid #1a2b18;letter-spacing:.04em;">Services</a>
+          <a style="font-size:13px;color:#8a9688;text-decoration:none;padding:12px 0;border-bottom:0.5px solid #1a2b18;letter-spacing:.04em;">About</a>
+          <a style="font-size:13px;color:#8a9688;text-decoration:none;padding:12px 0;border-bottom:0.5px solid #1a2b18;letter-spacing:.04em;">Process</a>
+          <a style="font-size:13px;color:#8a9688;text-decoration:none;padding:12px 0;letter-spacing:.04em;">Contact</a>
+        </div>
+        <div style="padding:16px 20px;">
+          <a style="background:#4a7c3f;color:#e8f5e3;padding:11px 0;border-radius:3px;font-size:13px;letter-spacing:.04em;text-decoration:none;display:block;text-align:center;">Request a Consultation</a>
+        </div>
+      </div>
+      <p style="font-size:12px;color:#8a9688;margin-top:8px;line-height:1.6;">Hamburger icon: 3 lines, middle line shorter and green — subtle brand detail. Open menu stacks full-width links with border dividers. CTA becomes full-width block button at the bottom.</p>
+    </div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <div>
+    <div class="tag-d" style="background:#1a2b18;border-color:#3d5c38;">Footer — Dark</div>
+
+    <div style="background:#0a0d0a;border:0.5px solid #2a3628;border-top:2px solid #4a7c3f;border-radius:8px;overflow:hidden;">
+
+      <!-- MAIN FOOTER BODY -->
+      <div style="padding:48px 40px;display:flex;gap:48px;">
+
+        <!-- BRAND COL -->
+        <div style="flex:1.4;">
+          <div style="display:flex;align-items:baseline;gap:2px;margin-bottom:12px;">
+            <span style="font-family:var(--font-serif);font-size:20px;color:#f0f0ee;">Vantage UK</span>
+            <span style="font-family:var(--font-serif);font-size:20px;color:#7ab55c;">.</span>
+          </div>
+          <p style="font-size:12px;color:#5c7a4e;letter-spacing:.06em;margin-bottom:16px;">Structured Marketing. Measured Execution.</p>
+          <p style="font-size:13px;color:#8a9688;line-height:1.75;max-width:220px;">A structured approach to digital marketing, aligned with business objectives — not trends.</p>
+          <div style="margin-top:20px;display:flex;flex-direction:column;gap:8px;">
+            <p style="font-size:12px;color:#5c7a4e;">zakihasanifti@gmail.com</p>
+            <p style="font-size:12px;color:#5c7a4e;">+880 1797 368213</p>
+          </div>
+        </div>
+
+        <!-- PAGES COL -->
+        <div style="flex:1;">
+          <p style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#3d5c38;margin-bottom:16px;">Pages</p>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <a style="font-size:13px;color:#8a9688;text-decoration:none;letter-spacing:.02em;">Home</a>
+            <a style="font-size:13px;color:#8a9688;text-decoration:none;letter-spacing:.02em;">Services</a>
+            <a style="font-size:13px;color:#8a9688;text-decoration:none;letter-spacing:.02em;">About</a>
+            <a style="font-size:13px;color:#8a9688;text-decoration:none;letter-spacing:.02em;">Process</a>
+            <a style="font-size:13px;color:#8a9688;text-decoration:none;letter-spacing:.02em;">Contact</a>
+          </div>
+        </div>
+
+        <!-- SERVICES COL -->
+        <div style="flex:1.2;">
+          <p style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#3d5c38;margin-bottom:16px;">Services</p>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <a style="font-size:13px;color:#8a9688;text-decoration:none;">Social Media & Presence</a>
+            <a style="font-size:13px;color:#8a9688;text-decoration:none;">Content Marketing</a>
+            <a style="font-size:13px;color:#8a9688;text-decoration:none;">Search Engine Optimisation</a>
+            <a style="font-size:13px;color:#8a9688;text-decoration:none;">Performance Marketing</a>
+            <a style="font-size:13px;color:#8a9688;text-decoration:none;">Strategy & Audit</a>
+          </div>
+        </div>
+
+        <!-- CTA COL -->
+        <div style="flex:1.2;">
+          <p style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#3d5c38;margin-bottom:16px;">Get Started</p>
+          <p style="font-size:13px;color:#8a9688;line-height:1.75;margin-bottom:18px;">A short conversation is often enough to identify the right next step.</p>
+          <a style="background:#4a7c3f;color:#e8f5e3;padding:10px 18px;border-radius:3px;font-size:12px;letter-spacing:.04em;text-decoration:none;display:inline-block;">Request a Consultation</a>
+        </div>
+      </div>
+
+      <!-- FOOTER BOTTOM BAR -->
+      <div style="border-top:0.5px solid #1a2b18;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;">
+        <p style="font-size:12px;color:#3d5c38;">© 2025 Vantage UK Digital. All rights reserved.</p>
+        <div style="display:flex;gap:24px;">
+          <a style="font-size:12px;color:#3d5c38;text-decoration:none;">Privacy Policy</a>
+          <a style="font-size:12px;color:#3d5c38;text-decoration:none;">Terms</a>
+        </div>
+        <p style="font-size:12px;color:#2a3628;">United Kingdom</p>
+      </div>
+    </div>
+
+    <!-- ANNOTATION -->
+    <div style="display:flex;gap:40px;margin-top:12px;padding:0 4px;">
+      <div style="flex:1;">
+        <p class="label">Top border</p>
+        <p style="font-size:12px;color:#8a9688;line-height:1.6;">2px solid #4A7C3F on the very top edge of the footer. The only place on the site a 2px green border is used — it signals a hard stop and section end.</p>
+      </div>
+      <div style="flex:1;">
+        <p class="label">Column structure</p>
+        <p style="font-size:12px;color:#8a9688;line-height:1.6;">4 columns: Brand (widest) / Pages / Services / CTA. Column headers in very muted dark green #3D5C38 — barely visible, structured not decorative.</p>
+      </div>
+      <div style="flex:1;">
+        <p class="label">Bottom bar</p>
+        <p style="font-size:12px;color:#8a9688;line-height:1.6;">3-way split: copyright left / policy links centre / country right. All text in near-invisible #3D5C38 — legal text should recede, not compete.</p>
+      </div>
+      <div style="flex:1;">
+        <p class="label">CTA in footer</p>
+        <p style="font-size:12px;color:#8a9688;line-height:1.6;">Solid green button, same as header. Short supporting line above it. This is the last conversion point on every page — keep it clean and unhurried.</p>
+      </div>
+    </div>
+  </div>
+
+</div>

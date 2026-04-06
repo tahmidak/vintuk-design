@@ -1,0 +1,189 @@
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .serif { font-family: var(--font-serif); }
+  .sans { font-family: var(--font-sans); }
+  .section-dark { background: #0a0d0a; padding: 60px 48px; }
+  .section-light { background: #f2f4ef; padding: 60px 48px; }
+  .eyebrow-dark { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #7ab55c; margin-bottom: 14px; font-weight: 500; }
+  .eyebrow-light { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #3b6d11; margin-bottom: 14px; font-weight: 500; }
+  .h2-dark { font-family: var(--font-serif); font-size: 28px; font-weight: 400; color: #f0f0ee; line-height: 1.25; margin-bottom: 10px; }
+  .h2-light { font-family: var(--font-serif); font-size: 28px; font-weight: 400; color: #111a0e; line-height: 1.25; margin-bottom: 10px; }
+  .body-dark { font-size: 14px; color: #8a9688; line-height: 1.75; }
+  .body-light { font-size: 14px; color: #4a5c48; line-height: 1.75; }
+  .accent-line-green { width: 32px; height: 2px; background: #4a7c3f; margin-bottom: 16px; }
+  .accent-line-light { width: 32px; height: 2px; background: #4a7c3f; margin-bottom: 16px; }
+  .divider-dark { border: none; border-top: 0.5px solid #2a3628; margin: 32px 0; }
+  .divider-light { border: none; border-top: 0.5px solid #c8d4c4; margin: 32px 0; }
+  .row { display: flex; gap: 16px; }
+  .col { flex: 1; }
+  /* Dark cards */
+  .card-dark { background: #0f1410; border: 0.5px solid #2a3628; border-radius: 8px; padding: 1.1rem 1.2rem; }
+  /* Light cards */
+  .card-light { background: #ffffff; border: 0.5px solid #c8d4c4; border-radius: 8px; padding: 1.1rem 1.2rem; }
+  .step-num-dark { font-family: var(--font-serif); font-size: 38px; color: #1f2e1c; line-height: 1; }
+  .step-num-light { font-family: var(--font-serif); font-size: 38px; color: #c8d4c4; line-height: 1; }
+  .step-title-dark { font-family: var(--font-serif); font-size: 15px; color: #f0f0ee; margin-top: 6px; }
+  .step-title-light { font-family: var(--font-serif); font-size: 15px; color: #111a0e; margin-top: 6px; }
+  .step-body-dark { font-size: 12px; color: #8a9688; margin-top: 6px; line-height: 1.65; }
+  .step-body-light { font-size: 12px; color: #4a5c48; margin-top: 6px; line-height: 1.65; }
+  .price-dark { font-size: 11px; color: #7ab55c; margin-top: 12px; letter-spacing: 0.04em; }
+  .price-light { font-size: 11px; color: #3b6d11; margin-top: 12px; letter-spacing: 0.04em; }
+  .svc-num-dark { font-size: 16px; color: #2a3628; margin-bottom: 8px; font-family: var(--font-serif); }
+  .svc-num-light { font-size: 16px; color: #c8d4c4; margin-bottom: 8px; font-family: var(--font-serif); }
+  .svc-title-dark { font-family: var(--font-serif); font-size: 14px; color: #f0f0ee; margin-bottom: 6px; }
+  .svc-title-light { font-family: var(--font-serif); font-size: 14px; color: #111a0e; margin-bottom: 6px; }
+  .btn-primary { background: #4a7c3f; color: #e8f5e3; border: none; padding: 10px 22px; border-radius: 4px; font-size: 13px; display: inline-block; letter-spacing: 0.03em; }
+  .btn-ghost-dark { background: transparent; color: #f0f0ee; border: 0.5px solid #4a5c48; padding: 10px 22px; border-radius: 4px; font-size: 13px; display: inline-block; }
+  .btn-ghost-light { background: transparent; color: #111a0e; border: 0.5px solid #7ab55c; padding: 10px 22px; border-radius: 4px; font-size: 13px; display: inline-block; }
+  .quote-light { font-family: var(--font-serif); font-size: 15px; color: #1a2b18; line-height: 1.7; font-style: italic; }
+  .quote-dark { font-family: var(--font-serif); font-size: 15px; color: #f0f0ee; line-height: 1.7; font-style: italic; }
+  .tag { display: inline-block; font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; background: #1a2b18; color: #7ab55c; border: 0.5px solid #3d5c38; padding: 3px 8px; border-radius: 3px; margin-bottom: 20px; }
+  .tag-light { display: inline-block; font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; background: #e4eedf; color: #3b6d11; border: 0.5px solid #a8c8a0; padding: 3px 8px; border-radius: 3px; margin-bottom: 20px; }
+</style>
+
+<div style="font-family: var(--font-sans); border-radius: 12px; overflow: hidden; border: 0.5px solid #2a3628;">
+
+  <!-- SECTION 1: DARK — Hero/Positioning -->
+  <div class="section-dark">
+    <div class="tag">Section 01 — Dark</div>
+    <div class="accent-line-green"></div>
+    <div style="display:flex;gap:40px;align-items:flex-start;">
+      <div style="flex:1.2;">
+        <p class="eyebrow-dark">Structured digital marketing</p>
+        <h2 class="h2-dark">Clarity Over Activity.<br><span style="color:#7ab55c;">Structure Over Noise.</span></h2>
+        <p class="body-dark" style="margin-top:12px;max-width:380px;">Many businesses invest in marketing without a clear framework. Channels are added, campaigns are launched—but without alignment, results remain inconsistent.</p>
+        <div style="display:flex;gap:10px;margin-top:24px;">
+          <span class="btn-primary">Request a Consultation</span>
+          <span class="btn-ghost-dark">View Services</span>
+        </div>
+      </div>
+      <div style="flex:1;">
+        <div class="card-dark" style="margin-bottom:10px;">
+          <p style="font-size:12px;color:#8a9688;line-height:1.65;">Each engagement begins with understanding context, not applying pre-set solutions. The focus is on what is relevant, structured, and measurable.</p>
+        </div>
+        <div style="display:flex;gap:10px;">
+          <div class="card-dark col" style="text-align:center;padding:14px 8px;">
+            <p style="font-family:var(--font-serif);font-size:22px;color:#7ab55c;">5+</p>
+            <p style="font-size:10px;color:#5c7a4e;letter-spacing:0.08em;text-transform:uppercase;margin-top:3px;">Services</p>
+          </div>
+          <div class="card-dark col" style="text-align:center;padding:14px 8px;">
+            <p style="font-family:var(--font-serif);font-size:22px;color:#7ab55c;">UK</p>
+            <p style="font-size:10px;color:#5c7a4e;letter-spacing:0.08em;text-transform:uppercase;margin-top:3px;">Based</p>
+          </div>
+          <div class="card-dark col" style="text-align:center;padding:14px 8px;">
+            <p style="font-family:var(--font-serif);font-size:22px;color:#7ab55c;">100%</p>
+            <p style="font-size:10px;color:#5c7a4e;letter-spacing:0.08em;text-transform:uppercase;margin-top:3px;">Structured</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: LIGHT — Services -->
+  <div class="section-light">
+    <div class="tag-light">Section 02 — Light</div>
+    <div class="accent-line-light"></div>
+    <p class="eyebrow-light">What we offer</p>
+    <h2 class="h2-light">Integrated Capabilities.<br>Modular Execution.</h2>
+    <p class="body-light" style="margin-top:10px;margin-bottom:28px;max-width:480px;">Our services are designed to function independently or in combination, depending on operational requirements.</p>
+    <div class="row">
+      <div class="card-light col">
+        <p class="svc-num-light">01</p>
+        <p class="svc-title-light">Social Media & Digital Presence</p>
+        <p style="font-size:12px;color:#4a5c48;line-height:1.6;">Structured management of brand communication across key platforms.</p>
+        <p class="price-light">€400 – €1,200 / mo</p>
+      </div>
+      <div class="card-light col">
+        <p class="svc-num-light">02</p>
+        <p class="svc-title-light">Content Marketing</p>
+        <p style="font-size:12px;color:#4a5c48;line-height:1.6;">Strategic content aligned with visibility and decision-making goals.</p>
+        <p class="price-light">€500 – €1,500 / mo</p>
+      </div>
+      <div class="card-light col">
+        <p class="svc-num-light">03</p>
+        <p class="svc-title-light">SEO</p>
+        <p style="font-size:12px;color:#4a5c48;line-height:1.6;">Long-term visibility through structured content-led strategies.</p>
+        <p class="price-light">€600 – €2,000 / mo</p>
+      </div>
+      <div class="card-light col">
+        <p class="svc-num-light">04</p>
+        <p class="svc-title-light">Performance Marketing</p>
+        <p style="font-size:12px;color:#4a5c48;line-height:1.6;">Targeted campaigns designed to drive measurable outcomes.</p>
+        <p class="price-light">€500 – €1,500 / mo</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:28px;">
+      <span class="btn-ghost-light">View All Services</span>
+    </div>
+  </div>
+
+  <!-- SECTION 3: DARK — Process -->
+  <div class="section-dark">
+    <div class="tag">Section 03 — Dark</div>
+    <div style="display:flex;gap:40px;align-items:flex-start;">
+      <div style="flex:1;">
+        <div class="accent-line-green"></div>
+        <p class="eyebrow-dark">How we work</p>
+        <h2 class="h2-dark">A Process Built<br>for Adaptability.</h2>
+        <p class="body-dark" style="margin-top:12px;">Each engagement follows a structured process, adjusted based on business needs and operational priorities.</p>
+      </div>
+      <div style="flex:2;">
+        <div class="row">
+          <div class="col">
+            <div class="step-num-dark">01</div>
+            <p class="step-title-dark">Understanding</p>
+            <p class="step-body-dark">Review of current position, objectives, and constraints.</p>
+          </div>
+          <div class="col">
+            <div class="step-num-dark">02</div>
+            <p class="step-title-dark">Direction</p>
+            <p class="step-body-dark">Selection of relevant services and aligned priorities.</p>
+          </div>
+          <div class="col">
+            <div class="step-num-dark">03</div>
+            <p class="step-title-dark">Execution</p>
+            <p class="step-body-dark">Implementation of agreed activities with consistency.</p>
+          </div>
+          <div class="col">
+            <div class="step-num-dark">04</div>
+            <p class="step-title-dark">Adjustment</p>
+            <p class="step-body-dark">Ongoing refinement based on performance and feedback.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 4: LIGHT — Testimonials -->
+  <div class="section-light">
+    <div class="tag-light">Section 04 — Light</div>
+    <div class="accent-line-light"></div>
+    <p class="eyebrow-light">Selected feedback</p>
+    <h2 class="h2-light" style="margin-bottom:28px;">What Clients Say.</h2>
+    <div class="row">
+      <div style="flex:1;border-left:2px solid #4a7c3f;padding-left:20px;">
+        <p class="quote-light">"Clear, structured, and easy to work with. The approach focuses on what actually matters rather than unnecessary activity."</p>
+        <p style="font-size:11px;color:#3b6d11;margin-top:12px;letter-spacing:0.06em;">— Brand Representative</p>
+      </div>
+      <div style="flex:1;border-left:2px solid #c8d4c4;padding-left:20px;">
+        <p class="quote-light">"Reliable execution and consistent output. Communication was always straightforward and aligned."</p>
+        <p style="font-size:11px;color:#3b6d11;margin-top:12px;letter-spacing:0.06em;">— Brand Representative</p>
+      </div>
+      <div style="flex:1;border-left:2px solid #c8d4c4;padding-left:20px;">
+        <p class="quote-light">"A practical approach to digital work. Everything handled in a structured and organised way, without unnecessary complexity."</p>
+        <p style="font-size:11px;color:#3b6d11;margin-top:12px;letter-spacing:0.06em;">— Brand Representative</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 5: DARK — CTA -->
+  <div class="section-dark" style="text-align:center;padding:60px 48px;border-top:2px solid #4a7c3f;">
+    <div class="tag" style="margin-bottom:20px;">Section 05 — Dark</div>
+    <p class="eyebrow-dark" style="text-align:center;">Get in touch</p>
+    <h2 class="h2-dark" style="font-size:32px;text-align:center;margin-bottom:12px;">Start with a Conversation.</h2>
+    <p class="body-dark" style="text-align:center;max-width:400px;margin:0 auto 28px;">A short discussion is often enough to identify gaps, clarify priorities, and determine next steps.</p>
+    <span class="btn-primary">Request a Consultation</span>
+  </div>
+
+</div>
